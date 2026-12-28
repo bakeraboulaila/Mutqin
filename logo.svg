@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="مُتْقِن">
+  <rect width="512" height="512" fill="#2F4A45"/>
+  <!-- open mushaf -->
+  <path d="M250 168C214 142 168 138 126 150V320C168 308 214 314 250 340Z" fill="#FAF7F0"/>
+  <path d="M262 168C298 142 344 138 386 150V320C344 308 298 314 262 340Z" fill="#FAF7F0"/>
+  <!-- firm base -->
+  <rect x="146" y="362" width="220" height="22" rx="11" fill="#C9A66B"/>
+  <circle cx="256" cy="118" r="12" fill="#C9A66B"/>
+</svg>
